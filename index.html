@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <nav>
+            <div class="left">Hassan</div>
+            <div class="right"><button id="addTaskButton">Add New task</button></div>
+        </nav>
+        <section class="board">
+            <div id="todo" class="task-column">
+                <div class="heading">
+                    <div class="left">To Do</div>
+                    <div class="right">Count</div>
+                </div>
+                
+            </div>
+            <div id="progress" class="task-column">
+                  <div class="heading">
+                    <div class="left">In progress</div>
+                    <div class="right">Count</div>
+                </div>
+            </div>
+            <div id="done" class="task-column">
+                  <div class="heading">
+                    <div class="left">Completed</div>
+                    <div class="right">Count</div>
+                </div>
+            </div>
+        </section>
+       <div class="modal-overlay" id="modal">
+    <div class="modal-box">
+        <h2 class="modal-title">Add Details</h2>
+
+        <div class="input-group">
+            <label for="titleInput">Title</label>
+            <input type="text" id="titleInput" placeholder="Enter title">
+        </div>
+
+        <div class="input-group">
+            <label for="descriptionInput">Description</label>
+            <input type="text" id="descriptionInput" placeholder="Enter description">
+        </div>
+
+        <div class="modal-actions">
+            <button class="btn cancel">Cancel</button>
+            <button class="btn submit">Save</button>
+        </div>
+    </div>
+</div>
+
+    </main>
+    
+
+    <script src="main.js"></script>
+</body>
+</html>
